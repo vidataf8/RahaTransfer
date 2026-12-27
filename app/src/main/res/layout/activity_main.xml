@@ -20,36 +20,46 @@
             android:textColor="#38BDF8"
             android:textSize="28sp"
             android:textStyle="bold"
-            android:layout_marginTop="12dp"/>
+            android:layout_marginTop="8dp"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/subtitle"
             android:textColor="#94A3B8"
-            android:textSize="14sp"
-            android:layout_marginBottom="20dp"/>
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnSend"
-            android:layout_width="match_parent"
-            android:layout_height="64dp"
-            android:text="@string/btn_send"
-            android:textSize="16sp"
-            android:textColor="#FFFFFF"
-            app:backgroundTint="#0284C7"
-            app:cornerRadius="16dp"
-            android:layout_marginBottom="12dp"/>
+            android:textSize="13sp"
+            android:layout_marginBottom="16dp"/>
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnReceive"
             android:layout_width="match_parent"
-            android:layout_height="64dp"
+            android:layout_height="60dp"
             android:text="@string/btn_receive"
-            android:textSize="16sp"
+            android:textSize="15sp"
             android:textColor="#FFFFFF"
             app:backgroundTint="#10B981"
             app:cornerRadius="16dp"
+            android:layout_marginBottom="10dp"/>
+
+        <ImageView
+            android:id="@+id/ivQrCode"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:visibility="gone"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvIpDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#FBBF24"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:visibility="gone"
             android:layout_marginBottom="12dp"/>
 
         <com.google.android.material.button.MaterialButton
@@ -61,16 +71,48 @@
             android:textColor="#0F172A"
             app:backgroundTint="#FBBF24"
             app:cornerRadius="16dp"
-            android:layout_marginBottom="16dp"/>
+            android:layout_marginBottom="10dp"/>
 
-        <ImageView
-            android:id="@+id/ivQrCode"
-            android:layout_width="200dp"
-            android:layout_height="200dp"
-            android:background="#FFFFFF"
-            android:padding="8dp"
-            android:visibility="gone"
-            android:layout_marginBottom="12dp"/>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <EditText
+                android:id="@+id/etTargetIp"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="48dp"
+                android:hint="IP گیرنده (مثال: 192.168.43.1)"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:background="#1E293B"
+                android:paddingHorizontal="12dp"
+                android:inputType="phone"
+                android:singleLine="true"
+                android:textSize="14sp"/>
+
+            <Button
+                android:id="@+id/btnConnectManual"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="تایید IP"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="#0284C7"/>
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSend"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="@string/btn_send"
+            android:textSize="15sp"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#0284C7"
+            app:cornerRadius="16dp"
+            android:layout_marginBottom="14dp"/>
 
         <TextView
             android:id="@+id/tvStatus"
@@ -89,13 +131,13 @@
             android:layout_height="wrap_content"
             android:orientation="horizontal"
             android:gravity="center"
-            android:layout_marginBottom="16dp">
+            android:layout_marginBottom="14dp">
 
             <Button
                 android:id="@+id/btnLangFa"
                 android:layout_width="0dp"
                 android:layout_weight="1"
-                android:layout_height="44dp"
+                android:layout_height="42dp"
                 android:text="فارسی"
                 android:textSize="12sp"
                 android:layout_marginEnd="4dp"
@@ -105,7 +147,7 @@
                 android:id="@+id/btnLangEn"
                 android:layout_width="0dp"
                 android:layout_weight="1"
-                android:layout_height="44dp"
+                android:layout_height="42dp"
                 android:text="English"
                 android:textSize="12sp"
                 android:layout_marginEnd="4dp"
@@ -115,7 +157,7 @@
                 android:id="@+id/btnLangAr"
                 android:layout_width="0dp"
                 android:layout_weight="1"
-                android:layout_height="44dp"
+                android:layout_height="42dp"
                 android:text="العربية"
                 android:textSize="12sp"
                 android:backgroundTint="#334155"/>
@@ -130,7 +172,7 @@
                 android:id="@+id/btnGuide"
                 android:layout_width="0dp"
                 android:layout_weight="1"
-                android:layout_height="52dp"
+                android:layout_height="48dp"
                 android:text="@string/btn_guide"
                 android:textSize="13sp"
                 app:backgroundTint="#475569"
@@ -141,7 +183,7 @@
                 android:id="@+id/btnContact"
                 android:layout_width="0dp"
                 android:layout_weight="1"
-                android:layout_height="52dp"
+                android:layout_height="48dp"
                 android:text="@string/btn_contact"
                 android:textSize="13sp"
                 app:backgroundTint="#475569"
