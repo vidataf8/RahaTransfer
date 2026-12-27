@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">رها انتقال</string>
+    <string name="subtitle">انتقال سریع تمام فایل‌ها بدون اینترنت</string>
+    <string name="btn_send">ارسال فایل (هر نوع فایلی)</string>
+    <string name="btn_receive">دریافت فایل (ساخت سرور و QR)</string>
+    <string name="btn_scan_qr">اتصال سریع با اسکن QR کد</string>
+    <string name="btn_guide">راهنمای کار با برنامه</string>
+    <string name="btn_contact">تماس با ما</string>
+    <string name="lang_label">زبان برنامه:</string>
+    <string name="status_ready">وضعیت: آماده انتقال</string>
+    <string name="guide_title">راهنمای رها انتقال</string>
+    <string name="guide_body">۱. هر دو گوشی را به یک وای‌فای مشترک وصل کنید یا هات‌اسپات یکی را روشن کنید.\n۲. در گوشی گیرنده دکمه «دریافت فایل» را بزنید تا آدرس IP و کد QR ساخته شود.\n۳. در گوشی فرستنده با دکمه «اسکن QR کد» کد را اسکن کنید.\n۴. سپس دکمه «ارسال فایل» را بزنید و هر نوع فایلی (عکس، فیلم، برنامه، فایل زیپ، سند) را با سرعت بالا ارسال کنید.\nفایل‌های دریافتی در پوشه Download ذخیره می‌شوند.</string>
+    <string name="contact_title">تماس با ما</string>
+    <string name="contact_body">ایمیل پشتیبانی:\nsj807002@gmail.com\n\nشماره‌های تماس:\n09107500642\n09107500643</string>
+</resources>

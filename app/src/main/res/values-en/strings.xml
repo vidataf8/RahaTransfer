@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Raha Transfer</string>
+    <string name="subtitle">High-speed offline file transfer</string>
+    <string name="btn_send">Send File (All Formats)</string>
+    <string name="btn_receive">Receive File (Create QR)</string>
+    <string name="btn_scan_qr">Quick Connect via QR Scan</string>
+    <string name="btn_guide">User Guide</string>
+    <string name="btn_contact">Contact Us</string>
+    <string name="lang_label">Language:</string>
+    <string name="status_ready">Status: Ready to transfer</string>
+    <string name="guide_title">Raha Transfer Guide</string>
+    <string name="guide_body">1. Connect both phones to the same Wi-Fi or turn on a Hotspot.\n2. On the receiver phone, tap "Receive File" to generate IP and QR code.\n3. On the sender phone, tap "Quick Connect via QR Scan".\n4. Tap "Send File" to transfer any file (photo, video, APK, ZIP, doc) at high speed.\nReceived files are saved in the Download folder.</string>
+    <string name="contact_title">Contact Us</string>
+    <string name="contact_body">Support Email:\nsj807002@gmail.com\n\nPhone Numbers:\n09107500642\n09107500643</string>
+</resources>

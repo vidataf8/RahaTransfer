@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">رها انتقال</string>
+    <string name="subtitle">نقل سريع لجميع الملفات بدون إنترنت</string>
+    <string name="btn_send">إرسال ملف (جميع الصيغ)</string>
+    <string name="btn_receive">استقبال ملف (إنشاء رمز QR)</string>
+    <string name="btn_scan_qr">اتصال سريع عبر مسح QR</string>
+    <string name="btn_guide">دليل الاستخدام</string>
+    <string name="btn_contact">اتصل بنا</string>
+    <string name="lang_label">لغة التطبيق:</string>
+    <string name="status_ready">الحالة: جاهز للنقل</string>
+    <string name="guide_title">دليل رها انتقال</string>
+    <string name="guide_body">1. قم بتوصيل الهاتفين بنفس شبكة الواي فاي أو نقطة الاتصال.\n2. في الهاتف المستقبل اضغط "استقبال ملف" لإنشاء رمز QR.\n3. في الهاتف المرسل امسح رمز QR للاتصال.\n4. اضغط "إرسال ملف" لنقل أي ملف بسرعة عالية.\nتُحفظ الملفات المستلمة في مجلد Download.</string>
+    <string name="contact_title">اتصل بنا</string>
+    <string name="contact_body">البريد الإلكتروني:\nsj807002@gmail.com\n\nأرقام الهاتف:\n09107500642\n09107500643</string>
+</resources>
